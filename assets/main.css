@@ -1,0 +1,254 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #DEDEDE;
+}
+
+.under-the-header-flex-container {
+    display: flex;
+}
+
+.header {
+    display: flex;
+    width: 100%;
+    background-color: white;
+    gap: 20px;
+    height: 50px;
+    align-self: center;
+}
+
+.kartinka-okolo-poiska {
+    display: block;
+    height: 30px;
+    width: 30px;
+    align-self: center;
+    padding-left: 20px;
+}
+.find {
+    height: 15px;
+    align-self: center;
+}
+
+.vk {
+    align-self: center;
+    font-size: 24px;
+    cursor: default;
+    user-select: none;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.bell {
+    align-self: center;
+    width: 20px;
+    height: 20px;
+}
+
+.aside {
+    width: 20%;
+}
+
+.nav {
+    background-color: #DEDEDE;
+    list-style: none;
+    text-align: left;
+    line-height: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-right: 30px;
+    padding-left: 10px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.ssylka-knopka {
+    display: block;
+    text-decoration: none;
+    color:black;
+    border-radius: 7px;
+}
+
+.ssylka-knopka:hover {
+    color: black;
+    background-color: #CCCCCC;
+}
+
+.main-flex-container {
+    display: flex;
+    width: 80%;
+    margin-top: 16px;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.big-picture {
+    width: 100%;
+    height: 200px;
+    border-radius: 10px 10px 0 0;
+}
+
+.main-information {
+    display: flex;
+    background-color: white;
+    gap: 20px;
+    border-radius: 10px;
+}
+
+.name {
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+
+.podname {
+    display: flex;
+    gap: 10px;
+    flex-grow: 1;
+}
+
+.avatarka {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    
+}
+
+.bok {
+    display: flex;
+    gap: 20px;
+}
+
+.sms {
+    width: 20px;
+    height: 20px;
+    
+}
+
+.phone {
+    width: 20px;
+    height: 20px;
+    
+}
+
+.go-friend {
+    font-family: Arial, Helvetica, sans-serif;
+    border-radius: 5px;
+    height: 22px;
+    width: 150px;
+    text-decoration: none;
+    background-color:rgb(86, 122, 232);
+    color: white;
+    text-align: center;
+    margin-left: 500px;
+}
+
+.podrobnee {
+    color: grey;
+    align-self: flex-start;
+}
+
+.podrobnee:hover {
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+.v-seti {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(141, 246, 141);
+    border-radius: 10px;
+    height: 20px;
+}
+
+.main-content {
+    display: flex;
+}
+
+.knopki-pod-foto {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    flex-basis: 70%;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+.foto {
+    display: flex;
+    gap: 10px;
+}
+.foto1, .foto2, .foto3 {
+    height: 250px;
+}
+
+.foto1 {
+    border-radius: 10px 0 0 10px;
+}
+
+.foto3 {
+    border-radius: 0 10px 10px 0;
+}
+
+.knopka-foto {
+    color: rgb(86, 122, 232);
+    text-decoration: none;
+    margin-right: 10px;
+    border: 0.5px solid grey;
+    border-radius: 4px;
+}
+
+.knopka-albom {
+    text-decoration: none;
+    color: grey;
+}
+
+.knopka-albom:hover, .knopka-foto:hover {
+    background-color: rgb(218, 218, 218);
+    border-radius: 4px;
+}
+
+.show-all {
+    text-decoration: none;
+    text-align: center;
+    color:  rgb(86, 122, 232);
+    border-radius: 4px;
+    background-color: rgb(235, 235, 235);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.friends {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+}
+
+.common-friend {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+}
+
+.friend {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+}
+
+.present {
+    width: 70px;
+    height: 70px;
+}
+
+.podpis {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+}
+
+.f {
+    background-color: white;
+    border-radius: 10px;
+    padding: 15px;
+}
